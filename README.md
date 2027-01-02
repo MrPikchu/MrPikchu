@@ -177,12 +177,8 @@ I'm a developer from Poland. I co-founded **AstroDevs**, a studio that builds Mi
 | <img alt="" src="assets/emoji/ore.svg" width="22" align="absmiddle"> **Anarchia-Drop** | Stone drops with mining levels, a leaderboard and a GUI editor |
 | <img alt="" src="assets/emoji/potion.svg" width="22" align="absmiddle"> **Anarchia-Items** | CobbleX, grenades, throwable TNT, farmers, turbo drops and enchantments |
 | <img alt="" src="assets/emoji/chest.svg" width="22" align="absmiddle"> **Anarchia-Kits** | Kits with previews, permissions, cooldowns and an in-game creator |
-| <img alt="" src="assets/emoji/house.svg" width="22" align="absmiddle"> **Lobby-Core** | Velocity lobby with a live server selector, queues and a PvP mode |
-| <img alt="" src="assets/emoji/hourglass.svg" width="22" align="absmiddle"> **QueueProxy** | Join queue at the Velocity proxy level |
 | <img alt="" src="assets/emoji/shield.svg" width="22" align="absmiddle"> **Bans** | Bans, mutes, kicks, warnings and IP bans with a player lookup GUI |
 | <img alt="" src="assets/emoji/coin.svg" width="22" align="absmiddle"> **Portfel** | Own currency with a shop GUI, transaction history and receipts |
-| <img alt="" src="assets/emoji/anvil.svg" width="22" align="absmiddle"> **Kowal** | Blacksmith with netherite upgrades, repairs and custom enchanted books |
-| <img alt="" src="assets/emoji/bar.svg" width="22" align="absmiddle"> **BossBar** | Animated boss bars with gradients and an in-game editor |
 
 </details>
 
